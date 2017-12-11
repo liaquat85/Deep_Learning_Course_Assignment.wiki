@@ -7,7 +7,7 @@ In this assignment, we have assigned to do this task
 1. Implement the Text classification with RNN model with new data set which is not used in class
 the new dataset text file is a short story by name of regret and it is uploaded here also in the folder the file name is 
 
-The file that has the python code is Filename:task1_lab3.py the file is there in the GitHub folder. 
+The file that has the python code is Filename:[task1_lab3.py](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3.py) the file is there in the GitHub folder. 
 
 2. Implement the Text classification with LSTM model with new data set which is not used in class
 
