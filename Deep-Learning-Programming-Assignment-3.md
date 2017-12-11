@@ -57,4 +57,14 @@ There are no parameters for the CNN network as we are giving the program two dif
 
 
 # VII. Evaluation & Discussion
+Let first post the results for RNN network
+
+[task1_lab3_result](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_result.PNG)
+[task1_lab3_graph.](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_graph.PNG)
+[/task1_lab3_scalar.](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_scalar.PNG)
+
+Now the results for LSTM model 
+[task2_lab3_result](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3_result.PNG)
+
+
 # VIII. Conclusion
