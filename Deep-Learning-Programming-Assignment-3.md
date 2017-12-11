@@ -11,11 +11,12 @@ The file that has the python code is Filename:[task1_lab3.py](https://github.com
 
 2. Implement the Text classification with LSTM model with new data set which is not used in class
 
-The file that has the python code is Filename:task2_lab3.py the file is there in the GitHub folder. 
+The file that has the python code is Filename:[task2_lab3.py](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3.py) the file is there in the GitHub folder. 
 
 3. Compare results of CNN, RNN, and LSTM for text classification (same data set for 3 models for comparison) and describe, which model is best for text classification based on your results
 
-The file that has the python code is Filename:task3_lab3.py the file is there in the GitHub folder. I have used the ICE4 for the measuring the accuracy and loss of the CNN network.
+The file that has the python code is Filename:[task3_lab3_train.py](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_train.py)
+[task3_lab3_eval.py](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_eval.py) the file is there in the GitHub folder. I have used the ICE4 for the measuring the accuracy and loss of the CNN network.
 
 
 # III. Approaches/Methods
