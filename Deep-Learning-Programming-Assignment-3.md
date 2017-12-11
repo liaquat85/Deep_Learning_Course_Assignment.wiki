@@ -71,5 +71,11 @@ Now the results for LSTM model as done in task2_lab3.py file
 
 now results for the CNN network as done in the task3_lab3.py file
 
+![Task 3 result](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3_result.PNG)
+![Task 3 Graph](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_graph.PNG)
+![Task 3 scalar](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_scalar.PNG)
+![Task 3 histograms](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_histrograms.PNG)
+![Task 3 distributions](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task3_lab3_distributions.PNG)
+
 
 # VIII. Conclusion
