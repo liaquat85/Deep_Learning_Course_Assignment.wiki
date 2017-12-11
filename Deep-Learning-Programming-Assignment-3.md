@@ -61,9 +61,13 @@ Let first post the results for RNN network done in task1_lab3.py file
 
 ![Task 1 result](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_result.PNG)
 ![Task 1 Graph](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_graph.PNG)
+![Task 1 scalar](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task1_lab3_scalar.PNG)
 
 Now the results for LSTM model as done in task2_lab3.py file 
 
+![Task 2 result](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3_result.PNG)
+![Task 2 Graph](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3_graph.PNG)
+![Task 2 scalar](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/lab%203/task2_lab3_scalar.PNG)
 
 now results for the CNN network as done in the task3_lab3.py file
 
