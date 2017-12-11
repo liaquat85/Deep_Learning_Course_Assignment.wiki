@@ -41,6 +41,18 @@ n_input = 10
 n_hidden = 100
 ```
 
+Parameters for task2 are 
+```
+# Parameters
+learning_rate = 0.001
+training_iters = 10000
+display_step = 1000
+n_input = 2
+
+# number of units in RNN cell
+n_hidden = 10
+```
+There are no parameters for the CNN network as we are giving the program two different set of data so that it can measure the accuracy itself. 
 
 
 # VII. Evaluation & Discussion
