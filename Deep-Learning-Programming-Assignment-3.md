@@ -5,14 +5,25 @@ We have studied the different neural network. namely convolutional Neutral Netwo
 # II. Objectives.
 In this assignment, we have assigned to do this task
 1. Implement the Text classification with RNN model with new data set which is not used in class
-the new dataset text file is a short story by name of regret and it is uploaded here also in the folder the file name is task1_lab3.py
+the new dataset text file is a short story by name of regret and it is uploaded here also in the folder the file name is 
+
+The file that has the python code is Filename:task1_lab3.py the file is there in the GitHub folder. 
+
 2. Implement the Text classification with LSTM model with new data set which is not used in class
+
+The file that has the python code is Filename:task2_lab3.py the file is there in the GitHub folder. 
+
 3. Compare results of CNN, RNN, and LSTM for text classification (same data set for 3 models for comparison) and describe, which model is best for text classification based on your results
+
+The file that has the python code is Filename:task3_lab3.py the file is there in the GitHub folder. I have used the ICE4 for the measuring the accuracy and loss of the CNN network.
+
 
 # III. Approaches/Methods
 I use the method that was described in the ICE 4 and ICE5. That is, I used a text file to train the model on that and then evaluate the mode and get its accuracy to compare all results. In RNN I measure the accuracy by giving two different text file each of which has different words for different fields. In the evaluation, I give the python two different sentences and then print out whether the computer can recognize the words from the field or not. Whereas in the RNN model I program the python in such a way that it creates a short story based on the two words that I give to the program. 
 
 # IV. Workflow
+The workflow is in a way that I have used two different approaches for comparing the result of RNN and CNN network. I will define both networks in term of accuracy by applying both the network on the same dataset by name of the regret.txt file.
+
 # V. Datasets
 The new dataset is text file by name of regret.txt, which is a short story by copied from the internet. which is also attached in the folder. 
 # VI. Parameters
