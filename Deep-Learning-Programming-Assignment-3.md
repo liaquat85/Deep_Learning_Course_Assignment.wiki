@@ -80,16 +80,6 @@ now results for the CNN network as done in the task3_lab3.py file
 
 # VIII. Conclusion
 
-They are both different architectures of neural nets that perform well on different types of data. RNNs are good with series of data (one thing happens after another) and are used a lot in problems that can be framed as “what will happen next given…” while CNNs are especially good at problems like image classification.
+They are two distinct styles of neural nets that perform well on different types of data. RNNs are good with sequence of data that is continuous and are used a lot in problems that can be outlined as what is going to happen in future if something is given whereas CNNs are especially better at complications like image classification.
 
-RNNs (recurrent neural networks) are made up of one node. It is fed data then outputs a result back into itself, and continues to do this. Breakthroughs like LSTM (long short-term memory) make it smart at remembering things that have happened in the past and finding patterns across time to make its next guesses make sense.
-
-CNNs (convolutional neural networks) essentially have three parts, convolution layers, pooling layers, and fully-connected layers. It usually takes a 2D (sometimes more dimensions) matrix and outputs a result.
-
-Convolution starts at the top left and takes a small window with a certain width and height and performs an operation on that, the operation is usually a matrix multiplication where the matrix to multiply by is decided via gradient descent to get the best final results. It then moves according to a stride parameter and does the same. It does this all the way across the image and outputs a new image.
-
-Pooling is similar in the sense that it breaks the image down using small windows; however, the operation it runs on this small window is usually (average, max, or min) to combine the small window into a single pixel.
-
-After a set amount of convolutions and pooling, the final output is put through a fully connected layer, which is a conventional feed-forward neural network to output a result.
-
-You can think of the pooling and convolution layers as a form of image pre-processing similar to what was done in traditional computer vision, except the parameters like the matrix in each convolution layer is decided by gradient descent.
+In the assignment, I tried to compare the results for same data set that is regret.txt, which is just a short story about a person, who regret something in his life.  Both neural network has advantages and disadvantages when compared to one another. For some application like predicting the future word given some other word RNN network work better than CNN, whereas when to classify an image from different sort of image CNN network fine. I tried to compare their accuracy and loss as given the pictures above, one can see that given constraints the RNN neural works better as we have use the application of finding the next words from given words. 
