@@ -26,6 +26,22 @@ The workflow is in a way that I have used two different approaches for comparing
 
 # V. Datasets
 The new dataset is text file by name of regret.txt, which is a short story by copied from the internet. which is also attached in the folder. 
+
 # VI. Parameters
+
+Parameters for task1 are 
+```
+# Parameters
+learning_rate = 0.001
+training_iters = 10000
+display_step = 1000
+n_input = 10
+
+# number of units in RNN cell
+n_hidden = 100
+```
+
+
+
 # VII. Evaluation & Discussion
 # VIII. Conclusion
