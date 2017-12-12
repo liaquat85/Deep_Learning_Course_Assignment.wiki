@@ -6,7 +6,7 @@ In class exercise:
 ## Output is 
 
 ![Result with score](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/DL_CIE7/result%20DQN.png)
-[Running of game](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/DL_CIE7/game%20running.png)
+![Running of game](https://github.com/liaquat85/Deep_Learning_Course_Assignment/blob/master/DL_CIE7/game%20running.png)
 
 # 2. Try the same code with another game like MountainCar
 
